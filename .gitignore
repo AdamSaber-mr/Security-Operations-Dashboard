@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+sentinel.db*
+
+# Node
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Env / OS
+.env
+.DS_Store
